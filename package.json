@@ -1,0 +1,35 @@
+{
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"lint": "eslint .",
+		"prettier": "prettier . --write"
+	},
+	"dependencies": {
+		"@reactuses/core": "^6.1.6",
+		"preact": "^10.26.9",
+		"preact-iso": "^2.11.0",
+		"preact-render-to-string": "^6.6.4"
+	},
+	"devDependencies": {
+		"@boxyplayz/prettier-config": "^1.0.0",
+		"@eslint/css": "^0.14.1",
+		"@preact/preset-vite": "^2.10.2",
+		"@trivago/prettier-plugin-sort-imports": "^6.0.0",
+		"eslint": "^9.39.2",
+		"eslint-config-preact": "^2.0.0",
+		"eslint-plugin-react": "^7.37.5",
+		"jiti": "^2.6.1",
+		"prettier": "^3.7.4",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.49.0",
+		"vite": "^7.0.4"
+	},
+	"eslintConfig": {
+		"extends": "preact"
+	},
+	"prettier": "@boxyplayz/prettier-config"
+}
